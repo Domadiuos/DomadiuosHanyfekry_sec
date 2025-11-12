@@ -1,0 +1,44 @@
+﻿@model  Course
+<h1>Update Course</h1>
+
+
+
+
+<form method="post">
+    <input type="hidden" asp-for="CourseId" />
+
+    <span asp-validation-for="Title"></span>
+    <label asp-for="Title">Title</label>
+    <input asp-for="Title" />
+    <br /> <br />
+
+    <span asp-validation-for="Description"></span>
+    <label asp-for="Description">Description</label>
+    <input asp-for="Description" />
+    <br /> <br />
+
+
+    <span asp-validation-for="Status"></span>
+    <label asp-for="Status">Status</label>
+    <select asp-for="Status">
+      <option>Choose</option>
+        <option value="NotStarted">NotStarted</option>
+      <option value="Ongoing">Choose</option>
+        <option value="Complete">Complete</option>
+  </select>
+    <br /> <br />
+
+    <span asp-validation-for="StudentId"></span>
+    <label asp-for="StudentId">StudentId</label>
+    <input asp-for="StudentId" />
+    <br /> <br />
+
+
+    <button type="submit" class="btn btn-primary">Update Course</button>
+
+</form>
+
+@section Scripts
+{
+    <partial name="_ValidationScriptsPartial"></partial>
+}

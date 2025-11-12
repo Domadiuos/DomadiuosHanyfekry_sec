@@ -1,0 +1,33 @@
+﻿@model Student
+<h1>Add Student</h1>
+
+<form method="post">
+
+    <span asp-validation-for="Name"></span>
+    <label asp-for="Name">Name</label>
+    <input asp-for="Name" />
+    <br /> <br />
+
+    <span asp-validation-for="Email"></span>
+    <label asp-for="Email">Email</label>
+    <input asp-for="Email" />
+    <br /> <br />
+
+    <span asp-validation-for="Phone"></span>
+    <label asp-for="Phone">Phone</label>
+    <input asp-for="Phone" />
+    <br /> <br />
+
+    <span asp-validation-for="Password"></span>
+    <label asp-for="Password">Password</label>
+    <input asp-for="Password" />
+    <br /> <br />
+
+    <button type="submit" class="btn btn-primary">Add Student</button>
+
+</form>
+
+@section Scripts
+{
+    <partial name="_ValidationScriptsPartial"></partial>
+}
